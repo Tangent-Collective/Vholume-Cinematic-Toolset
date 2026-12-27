@@ -92,7 +92,7 @@ screen).
 4. Play on a bit, stop, fly somewhere else, press **F8** again. Two or three keys are enough for a good move.
 5. Press **F6** for the **Path Cam**, **Home** to go back to the start, and **F7** to watch the shot.
 6. In VCT, drag the amber keys on the timeline to change the timing, or press **K** to key the view again.
-7. **Render…** saves it as a video. The first time it asks where ffmpeg is (free; see [Render a video](#render-a-video)).
+7. **Render…** saves it as a video. The first time it asks where ffmpeg is (free; see [Render a Video](#render-a-video)).
 
 Prefer not to key anything? In the **Camera** tab press **+ Tracking**, then **Cut to it at the playhead**: that camera follows the runner by
 itself.
@@ -287,7 +287,7 @@ inside its own edges. Color is kept for things you need to tell apart:
   - **Ghost**: POV on / off, Drive, Release, *Load the project's replay*, *Clear* (takes the replays out of the game),
     *Head fix*, *Replay sounds*
   - **Overlay** and **Scene** (hide HUD, *Hide nameplates during playback*, *Hide player during playback*, *Play in third
-    person*, ghost opacity, ghost look, the HUD while playing, *Player opacity*, *Fog*; see [In the game](#in-the-game))
+    person*, ghost opacity, ghost look, the HUD while playing, *Player opacity*, *Fog*; see [In The Game](#in-the-game))
   - **Free camera**: speed / sensitivity / FOV. Until you type a FOV, it is the game's own (your FOV setting); **Use the
     game's FOV** goes back to it. **Jump the free camera to the VCT camera** puts it where the shot's camera is.
   - Overlay, Scene, Free camera, *Head fix* and *Replay sounds* are kept as you last set them, for every project (a new project and an opened
@@ -295,7 +295,7 @@ inside its own edges. Color is kept for things you need to tell apart:
   - **Player tracking** for the free camera (below)
   - **Record**: turns a flight into keys. *Pos tol* / *Rot tol*: how far the keys may stray from what you flew, in cm and
     degrees (smaller = more keys).
-  - **Hotkeys** (below), **Console** (sends a command to the game's own console: see [Console commands](#console-commands)) and the **Log**
+  - **Hotkeys** (below), **Console** (sends a command to the game's own console: see [Console Commands](#console-commands)) and the **Log**
     (its bottom corner shows the build: `Build 1.4.56 · <date>`, and the game's vct.dll version when connected; send it
     with a bug report)
   - **Appearance** and **Plugins** (see *Plugins*)
